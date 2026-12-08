@@ -1,0 +1,22 @@
+
+review,sentiment
+"This product is amazing and works perfectly",positive
+"I absolutely love this product",positive
+"Excellent quality and fast delivery",positive
+"Very happy with my purchase",positive
+"Wonderful product, highly recommended",positive
+"Great value for money",positive
+"The quality is fantastic",positive
+"Beautiful design and easy to use",positive
+"Superb performance, very satisfied",positive
+"Best product I have ever purchased",positive
+"This is a terrible product",negative
+"I am very disappointed with this purchase",negative
+"Poor quality and bad performance",negative
+"Not worth the money",negative
+"Completely useless and frustrating",negative
+"Very bad experience",negative
+"The product stopped working",negative
+"Delivery was late and packaging was damaged",negative
+"I regret buying this product",negative
+"Absolutely waste of money",negative
